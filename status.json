@@ -1,7 +1,7 @@
 {
   "project": "PayoutFile",
   "state": "blocked",
-  "note": "Phase 0 in PR #2 awaiting Darius review; accountant list 13 of 17 verified, still short of 30; need a real seller file and 3 accountant commitments",
-  "pr": "https://github.com/Darius0852/payoutfile/pull/2",
-  "updated": "2026-12-17T21:27:19Z"
+  "note": "Phase 1 design is in draft PR #3; SKU.io schema step needs www.sku.io, docs.sku.io and help.sku.io allow-listed",
+  "pr": "https://github.com/Darius0852/payoutfile/pull/3",
+  "updated": "2026-12-17T21:42:50Z"
 }
