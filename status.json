@@ -1,7 +1,7 @@
 {
   "project": "PayoutFile",
-  "state": "idle",
-  "note": "PR #5 merged by Darius; idle until Light wires sandbox and compares the first real Polar delivery, or sends a new task",
-  "pr": "https://github.com/Darius0852/payoutfile/pull/5",
-  "updated": "2026-12-17T22:43:39Z"
+  "state": "finished",
+  "note": "Security audit finished; report is in the draft PR, awaiting Darius review",
+  "pr": "https://github.com/Darius0852/payoutfile/pull/6",
+  "updated": "2026-12-17T23:52:53Z"
 }
