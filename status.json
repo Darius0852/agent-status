@@ -1,7 +1,7 @@
 {
   "project": "PayoutFile",
   "state": "idle",
-  "note": "Security audit PR #6 is ready for review by Darius; idle until review or a new task",
+  "note": "Security audit PR #6 merged by Darius; idle until Light approves fixes or sends a new task",
   "pr": "https://github.com/Darius0852/payoutfile/pull/6",
-  "updated": "2026-12-17T23:56:11Z"
+  "updated": "2026-12-17T23:56:22Z"
 }
