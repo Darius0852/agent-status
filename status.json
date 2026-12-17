@@ -1,7 +1,7 @@
 {
   "project": "PayoutFile",
   "state": "finished",
-  "note": "Phase 2 licence keys built in test mode, draft PR #4 (stacked on #3); needs review, Polar docs check, real accounts at launch",
-  "pr": "https://github.com/Darius0852/payoutfile/pull/4",
-  "updated": "2026-12-17T21:53:07Z"
+  "note": "Phase 3 test-wiring prep done in draft PR #5 (sandbox only); Polar docs unreachable so handler is aligned to Polar's SDK, not docs",
+  "pr": "https://github.com/Darius0852/payoutfile/pull/5",
+  "updated": "2026-12-17T22:36:14Z"
 }
