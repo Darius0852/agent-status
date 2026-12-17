@@ -1,7 +1,7 @@
 {
   "project": "PayoutFile",
   "state": "blocked",
-  "note": "Verification pass 1 done; waiting on real Temu/Whatnot sample files, a pasted Xero import article, and allow-listed accountant sites",
+  "note": "Xero rules now recorded; still waiting on real Temu/Whatnot sample files and allow-listed accountant sites",
   "pr": "https://github.com/Darius0852/payoutfile/pull/1",
-  "updated": "2026-12-17T21:09:45Z"
+  "updated": "2026-12-17T21:16:18Z"
 }
