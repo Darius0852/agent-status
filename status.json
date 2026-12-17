@@ -1,7 +1,7 @@
 {
   "project": "PayoutFile",
-  "state": "blocked",
-  "note": "Phase 1 design is in draft PR #3; SKU.io schema step needs www.sku.io, docs.sku.io and help.sku.io allow-listed",
-  "pr": "https://github.com/Darius0852/payoutfile/pull/3",
-  "updated": "2026-12-17T21:42:50Z"
+  "state": "finished",
+  "note": "Phase 2 licence keys built in test mode, draft PR #4 (stacked on #3); needs review, Polar docs check, real accounts at launch",
+  "pr": "https://github.com/Darius0852/payoutfile/pull/4",
+  "updated": "2026-12-17T21:53:07Z"
 }
