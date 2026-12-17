@@ -1,7 +1,7 @@
 {
   "project": "PayoutFile",
   "state": "finished",
-  "note": "Phase 3 test-wiring prep done in draft PR #5 (sandbox only); Polar docs unreachable so handler is aligned to Polar's SDK, not docs",
+  "note": "Phase 3 draft PR #5 updated: webhook verified against Polar docs and SDK, SETUP.md ready for Light; real sandbox delivery still to compare",
   "pr": "https://github.com/Darius0852/payoutfile/pull/5",
-  "updated": "2026-12-17T22:36:14Z"
+  "updated": "2026-12-17T22:40:48Z"
 }
