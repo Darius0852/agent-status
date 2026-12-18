@@ -1,1 +1,1 @@
-{"project":"PayoutFile","state":"working","note":"Plan tiers: server activation tracking done and pushed (draft PR); building client gating, client profiles and copy next","pr":"https://github.com/Darius0852/payoutfile/pull/26","updated":"2026-12-18T19:03:03Z"}
+{"project":"PayoutFile","state":"idle","note":"Plan tiers built and tested (draft PR, CI green); needs Neon migration 0004 before the new Worker goes live, then Darius to merge","pr":"https://github.com/Darius0852/payoutfile/pull/26","updated":"2026-12-18T19:15:21Z"}
