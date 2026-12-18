@@ -1,7 +1,1 @@
-{
-  "project": "PayoutFile",
-  "state": "idle",
-  "note": "Security audit PR #6 merged by Darius; idle until Light approves fixes or sends a new task",
-  "pr": "https://github.com/Darius0852/payoutfile/pull/6",
-  "updated": "2026-12-17T23:56:22Z"
-}
+{"project":"PayoutFile","state":"working","note":"Merge conflicts cleared on open PRs; opened hardening PR; continuing fix programme","pr":"https://github.com/Darius0852/payoutfile/pull/12","updated":"2026-12-18T00:20:49Z"}
