@@ -1,1 +1,1 @@
-{"project":"PayoutFile","state":"finished","note":"All code-side work merged including release gate; remaining items are Darius decisions and Light's Polar, Neon and DNS steps (docs/parked-decisions.md)","pr":"https://github.com/Darius0852/payoutfile/pull/24","updated":"2026-12-18T16:18:59Z"}
+{"project":"PayoutFile","state":"working","note":"Plan tiers: server activation tracking done and pushed (draft PR); building client gating, client profiles and copy next","pr":"https://github.com/Darius0852/payoutfile/pull/26","updated":"2026-12-18T19:03:03Z"}
