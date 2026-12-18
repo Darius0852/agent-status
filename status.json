@@ -1,1 +1,1 @@
-{"project":"PayoutFile","state":"idle","note":"Plan tiers built and tested (draft PR, CI green); needs Neon migration 0004 before the new Worker goes live, then Darius to merge","pr":"https://github.com/Darius0852/payoutfile/pull/26","updated":"2026-12-18T19:15:21Z"}
+{"project":"PayoutFile","state":"finished","note":"Plan tiers merged; remaining: Light runs Neon migration 0004 then redeploys the Worker, plus Darius's parked decisions (docs/parked-decisions.md)","pr":"https://github.com/Darius0852/payoutfile/pull/26","updated":"2026-12-18T19:26:37Z"}
