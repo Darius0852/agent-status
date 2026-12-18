@@ -1,1 +1,1 @@
-{"project":"PayoutFile","state":"idle","note":"Go-live prep merged; release gate PR ready for Darius; remaining items are his decisions and Light's Polar, Neon and DNS steps","pr":"https://github.com/Darius0852/payoutfile/pull/24","updated":"2026-12-18T16:15:12Z"}
+{"project":"PayoutFile","state":"finished","note":"All code-side work merged including release gate; remaining items are Darius decisions and Light's Polar, Neon and DNS steps (docs/parked-decisions.md)","pr":"https://github.com/Darius0852/payoutfile/pull/24","updated":"2026-12-18T16:18:59Z"}
