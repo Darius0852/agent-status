@@ -1,1 +1,1 @@
-{"project":"PayoutFile","state":"blocked","note":"Pages rebuilt from main; Worker redeploy and live check blocked on Cloudflare credentials. Draft PR adds safe deploy and check tooling.","pr":"https://github.com/Darius0852/payoutfile/pull/27","updated":"2026-12-18T19:33:27Z"}
+{"project":"PayoutFile","state":"blocked","note":"Worker redeploy waiting: new Cloudflare env vars not loaded in this session; needs a fresh session.","pr":"https://github.com/Darius0852/payoutfile/pull/27","updated":"2026-12-18T19:42:52Z"}
