@@ -1,1 +1,1 @@
-{"project":"PayoutFile","state":"working","note":"Go-live prep PR opened (support address, migration doc, Polar wording); now working the production content pack on the release gate PR","pr":"https://github.com/Darius0852/payoutfile/pull/25","updated":"2026-12-18T15:59:01Z"}
+{"project":"PayoutFile","state":"idle","note":"Gate content pack and go-live prep PRs ready; remaining items are Darius decisions and Light's Polar, Neon and DNS steps (see parked-decisions doc)","pr":"https://github.com/Darius0852/payoutfile/pull/24","updated":"2026-12-18T16:08:50Z"}
