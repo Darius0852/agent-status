@@ -1,1 +1,7 @@
-{"project": "chat-report (Brandon-style AI chat report app)", "state": "blocked", "note": "Phase 1 PR ready for review: WhatsApp/paste/Meta JSON/LINE/KakaoTalk parsers + name cleanup, 56 tests, Vercel preview green. Need: OPENAI_API_KEY in this environment to build screenshots-via-vision (last Phase 1 item) and the Phase 2 report engine.", "pr": "https://github.com/Darius0852/chat-report/pull/2", "updated": "2026-12-19T00:28:38Z"}
+{
+  "project": "chat-report (Brandon-style AI chat report app)",
+  "state": "review",
+  "note": "Parity pass + one-modal flow ready for review in draft PR #4. whatbrandonthinks.com and api.openai.com now allowed; OpenAI key not yet tested (my first call using it was held for approval) - Phase 2 starts once that call is allowed.",
+  "pr": "https://github.com/Darius0852/chat-report/pull/4",
+  "updated": "2026-12-19T01:44:53Z"
+}
