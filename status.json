@@ -1,7 +1,7 @@
 {
   "project": "chat-report (Brandon-style AI chat report app)",
-  "state": "working",
-  "note": "Phase 4 started (Stripe test-mode unlock, Deep reports, Ask). Building now; to test checkout for real I'll need Stripe TEST keys: STRIPE_SECRET_KEY (sk_test_...) in the Default cloud environment and in Vercel (Production+Preview) for chat-report. Webhook secret details follow in the PR.",
-  "pr": "https://github.com/Darius0852/chat-report/pull/7",
-  "updated": "2026-12-19T09:57:53Z"
+  "state": "blocked",
+  "note": "Phase 4 PR #8 ready for review (Stripe test-mode unlock, Deep reports, Ask + question packs; access-code gate kept). To take test payments on prod, set in Vercel (Production+Preview) for chat-report: STRIPE_SECRET_KEY = Stripe TEST secret key (sk_test_...); and recommended STRIPE_WEBHOOK_SECRET = signing secret of a Stripe test webhook endpoint https://chatverdict.app/api/payments/webhook for event checkout.session.completed.",
+  "pr": "https://github.com/Darius0852/chat-report/pull/8",
+  "updated": "2026-12-19T10:10:52Z"
 }
