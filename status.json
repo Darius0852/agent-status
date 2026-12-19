@@ -1,7 +1,7 @@
 {
   "project": "chat-report (Brandon-style AI chat report app)",
-  "state": "working",
-  "note": "Phase 3 (email-code auth, saved reports, share links) in progress. Needed in Vercel env before it can ship: RESEND_API_KEY (sending domain chatverdict.app) and a Neon Postgres DATABASE_URL (pooled). Building against local Postgres meanwhile.",
-  "pr": "https://github.com/Darius0852/chat-report/pull/5",
-  "updated": "2026-12-19T02:50:46Z"
+  "state": "blocked",
+  "note": "Phase 3 PR #6 ready for review (accounts, saved reports, share links, page-view-only Vercel Analytics; migration auto-runs on deploy). Need: CRON_SECRET (any long random string) in Vercel Production for chat-report, else the daily chat-purge cron is refused.",
+  "pr": "https://github.com/Darius0852/chat-report/pull/6",
+  "updated": "2026-12-19T03:05:09Z"
 }
