@@ -1,7 +1,7 @@
 {
   "project": "chat-report (Brandon-style AI chat report app)",
-  "state": "blocked",
-  "note": "Favicon PR #7 ready for review (site's Marlowe header mark as SVG/ICO/PNG/apple-touch; Next.js default removed). Still needed unless already done: CRON_SECRET (any long random string) in Vercel Production for chat-report, for the daily chat-purge cron. Next: Phase 4.",
+  "state": "working",
+  "note": "Phase 4 started (Stripe test-mode unlock, Deep reports, Ask). Building now; to test checkout for real I'll need Stripe TEST keys: STRIPE_SECRET_KEY (sk_test_...) in the Default cloud environment and in Vercel (Production+Preview) for chat-report. Webhook secret details follow in the PR.",
   "pr": "https://github.com/Darius0852/chat-report/pull/7",
-  "updated": "2026-12-19T03:14:43Z"
+  "updated": "2026-12-19T09:57:53Z"
 }
