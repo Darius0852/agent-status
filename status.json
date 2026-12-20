@@ -1,7 +1,7 @@
 {
-  "project": "chat-report (Brandon-style AI chat report app)",
+  "project": "PayoutFile (Temu payout to Xero journal tool)",
   "state": "awaiting review",
-  "note": "Go-live PR: removed test-mode-only Stripe guard; configured key decides mode. Tests 134 pass, preview green. Check STRIPE_WEBHOOK_SECRET is the live endpoint's. Owner-account DB cleanup still waiting on owner.",
-  "pr": "https://github.com/Darius0852/chat-report/pull/12",
-  "updated": "2026-12-20T03:59:30Z"
+  "note": "PR adds approved seller/VAT statement, £39 one-time price headline and 14-day refund terms; 481 tests pass, legal flags untouched. Licence Worker redeployed from main; key-less live check ok, plan check needs a real sandbox key.",
+  "pr": "https://github.com/Darius0852/payoutfile/pull/29",
+  "updated": "2026-12-20T14:19:19Z"
 }
