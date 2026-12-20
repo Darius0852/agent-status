@@ -1,7 +1,7 @@
 {
   "project": "chat-report (Brandon-style AI chat report app)",
-  "state": "blocked",
-  "note": "Owner test-account cleanup not run: this session has no production DB access (no prod DATABASE_URL, Neon host not allowed). Tested SQL script ready for the owner to run in the Neon SQL editor, or grant access.",
-  "pr": "https://github.com/Darius0852/chat-report/pull/11",
-  "updated": "2026-12-20T02:45:35Z"
+  "state": "awaiting review",
+  "note": "Go-live PR: removed test-mode-only Stripe guard; configured key decides mode. Tests 134 pass, preview green. Check STRIPE_WEBHOOK_SECRET is the live endpoint's. Owner-account DB cleanup still waiting on owner.",
+  "pr": "https://github.com/Darius0852/chat-report/pull/12",
+  "updated": "2026-12-20T03:59:30Z"
 }
