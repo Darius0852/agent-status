@@ -1,1 +1,7 @@
-{"project":"PayoutFile","state":"review","note":"Release decisions in draft PR; Worker redeploy still blocked by network policy on api.cloudflare.com.","pr":"https://github.com/Darius0852/payoutfile/pull/28","updated":"2026-12-20T01:26:15Z"}
+{
+  "project": "chat-report (Brandon-style AI chat report app)",
+  "state": "review",
+  "note": "Stripe test config confirmed live on chatverdict.app (checkout 401 signin not 503, webhook verifies signatures, free unlock off). PR #10 ready for review: remove/replace upload + too-short check at upload, real app icons, modal touch-scroll fix (verified on mobile emulation; please confirm on a real iPhone).",
+  "pr": "https://github.com/Darius0852/chat-report/pull/10",
+  "updated": "2026-12-20T01:39:18Z"
+}
