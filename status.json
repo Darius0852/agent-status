@@ -1,7 +1,1 @@
-{
-  "project": "chat-report (Brandon-style AI chat report app)",
-  "state": "blocked",
-  "note": "Footer legal details PR #9 open (12past, address, support@chatverdict.app). Still needed for prod test payments (Phase 4): STRIPE_SECRET_KEY (sk_test_...) and recommended STRIPE_WEBHOOK_SECRET (test webhook https://chatverdict.app/api/payments/webhook, checkout.session.completed) in Vercel for chat-report.",
-  "pr": "https://github.com/Darius0852/chat-report/pull/9",
-  "updated": "2026-12-20T01:16:07Z"
-}
+{"project":"PayoutFile","state":"review","note":"Release decisions in draft PR; Worker redeploy still blocked by network policy on api.cloudflare.com.","pr":"https://github.com/Darius0852/payoutfile/pull/28","updated":"2026-12-20T01:26:15Z"}
