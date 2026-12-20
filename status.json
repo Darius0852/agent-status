@@ -1,7 +1,7 @@
 {
   "project": "chat-report (Brandon-style AI chat report app)",
-  "state": "review",
-  "note": "Stripe test config confirmed live on chatverdict.app (checkout 401 signin not 503, webhook verifies signatures, free unlock off). PR #10 ready for review: remove/replace upload + too-short check at upload, real app icons, modal touch-scroll fix (verified on mobile emulation; please confirm on a real iPhone).",
-  "pr": "https://github.com/Darius0852/chat-report/pull/10",
-  "updated": "2026-12-20T01:39:18Z"
+  "state": "awaiting review",
+  "note": "Marlowe emails ready for review: report-ready email + day-after follow-up (once per report, signed unsubscribe), tests passing.",
+  "pr": "https://github.com/Darius0852/chat-report/pull/11",
+  "updated": "2026-12-20T02:29:29Z"
 }
