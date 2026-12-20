@@ -1,7 +1,7 @@
 {
   "project": "chat-report (Brandon-style AI chat report app)",
-  "state": "awaiting review",
-  "note": "Fixed PR 11 preview build: report-emails migration now idempotent (IF NOT EXISTS); Vercel preview green on f4984f4, tests passing.",
+  "state": "blocked",
+  "note": "Owner test-account cleanup not run: this session has no production DB access (no prod DATABASE_URL, Neon host not allowed). Tested SQL script ready for the owner to run in the Neon SQL editor, or grant access.",
   "pr": "https://github.com/Darius0852/chat-report/pull/11",
-  "updated": "2026-12-20T02:34:08Z"
+  "updated": "2026-12-20T02:45:35Z"
 }
