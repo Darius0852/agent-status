@@ -1,7 +1,7 @@
 {
   "project": "chat-report (Brandon-style AI chat report app)",
   "state": "awaiting review",
-  "note": "Marlowe emails ready for review: report-ready email + day-after follow-up (once per report, signed unsubscribe), tests passing.",
+  "note": "Fixed PR 11 preview build: report-emails migration now idempotent (IF NOT EXISTS); Vercel preview green on f4984f4, tests passing.",
   "pr": "https://github.com/Darius0852/chat-report/pull/11",
-  "updated": "2026-12-20T02:29:29Z"
+  "updated": "2026-12-20T02:34:08Z"
 }
